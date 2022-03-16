@@ -16,7 +16,7 @@ Use the newly made receptors for the game (I will be using a modified pl0x arrow
 
 Mania Folder:
 
-![image](https://user-images.githubusercontent.com/55966752/158539285-d6b3840b-835f-4e2d-84f5-bd75465ff12b.png)
+![image](https://user-images.githubusercontent.com/55966752/158539876-bbf09042-fbd1-46a5-b0ff-538c0c67f787.png)
 
 Skin.ini:
 
