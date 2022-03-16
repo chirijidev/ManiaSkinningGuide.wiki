@@ -37,4 +37,7 @@ After doing this, let's go test the elements in game. Simply put Autoplay on and
 
 Now, you see that the new elements in game are, as not as what you think it'll become just by putting them in the skin folder and setting them up. That's not how it works in osu!mania sadly, but no worries! It's simple to fix this kind of stuff.
 
-First of all, let's use an image editing software. I will be using Adobe Photoshop in this one. For those who don't have Photoshop, I recommend using [Photopea](https://www.photopea.com), [paint.net](https://www.getpaint.net/download.html), or [GIMP](https://www.gimp.org)
+First, let's screenshot the gameplay first and open it. You may leave the autoplay after making a screenshot.
+
+Second, let's use an image editing software. (I will be using Adobe Photoshop in this one. For those who don't have Photoshop, I recommend using [Photopea](https://www.photopea.com), [paint.net](https://www.getpaint.net/download.html), or [GIMP](https://www.gimp.org))
+
