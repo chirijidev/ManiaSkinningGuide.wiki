@@ -31,3 +31,10 @@ Go back into the game and refresh the skin by pressing `CTRL + ALT + SHIFT + S`.
 
 ![image](https://user-images.githubusercontent.com/55966752/158541107-b1a9baf8-6a09-426b-b4cc-e0cc82b5444c.png)
 
+After doing this, let's go test the elements in game. Simply put Autoplay on and check any map on which key set you're modifying. I will be using 4k in this one.
+
+![screenshot065](https://user-images.githubusercontent.com/55966752/158541467-54324b25-3b8d-40f3-9e4d-e445a6b89b69.jpg)
+
+Now, you see that the new elements in game are, as not as what you think it'll become just by putting them in the skin folder and setting them up. That's not how it works in osu!mania sadly, but no worries! It's simple to fix this kind of stuff.
+
+First of all, let's use an image editing software. I will be using Adobe Photoshop in this one. For those who don't have Photoshop, I recommend using [Photopea](https://www.photopea.com), [paint.net](https://www.getpaint.net/download.html), or [GIMP](https://www.gimp.org)
