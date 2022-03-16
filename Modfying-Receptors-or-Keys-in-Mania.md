@@ -60,3 +60,11 @@ Now we've got our measurements, let's go to third, which is to modify the size o
 Note: I used a color fill layer because the key image has 50% opacity so I can see better.
 
 ![image](https://user-images.githubusercontent.com/55966752/158544719-50cdbdb2-dc21-4c63-b7bd-feca847f53e6.png)
+
+Right click the receptor layer, and convert it to smart object:
+
+![image](https://user-images.githubusercontent.com/55966752/158558287-d73f457f-9e42-46f4-900a-e65b0bc12893.png)
+
+The reason why we have to convert it to smart object is because we can keep its quality if we squish or stretch the image.
+
+Next, as we have seen that the
