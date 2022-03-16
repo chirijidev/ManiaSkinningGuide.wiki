@@ -12,7 +12,7 @@ Disclaimer: The assets that I use for the notes and receptors all have the same 
 
 ## Step 1: Preparation and Set-up
 
-Use the newly made receptors for the game (I will be using a modified pl0x arrow receptor in this one and use 4k.) Set them in your skin.ini directory. For me, I made a new folder in the skin folder and rename it to `Mania` and put all mania elements inside there. Here's my `Mania` folder and what I have set in my `skin.ini`:
+Use the newly made receptors for the game (I will be using a modified pl0x arrow receptor in this one and use 4k.) and set them in your skin.ini directory. For me, I made a new folder in the skin folder and rename it to `Mania` and put all mania elements inside there. Here's my `Mania` folder and what I have set in my `skin.ini`:
 
 Mania Folder:
 
@@ -23,6 +23,11 @@ Skin.ini:
 ![image](https://user-images.githubusercontent.com/55966752/158539104-8a7d017c-d404-4cb3-9ee5-7c766cb0e407.png)
 ![image](https://user-images.githubusercontent.com/55966752/158539232-374e586e-c3fa-46b2-b871-b69b9af04728.png)
 
+After setting this up, do not forget to edit the value `JudgementLine` and `KeysUnderNotes` to 1. This is very important as it will tell us where's the hitposition placed in game. You can use whatever hitposition you like, however I will be using `HitPosition: 468` in this one. 
 
 ## Step 2: Modification Time
+
+Go back into the game and refresh the skin by pressing `CTRL + ALT + SHIFT + S`. Go to settings first and set your score meter type to `None` especially if your hitposition is like around 450 and above.
+
+![image](https://user-images.githubusercontent.com/55966752/158541107-b1a9baf8-6a09-426b-b4cc-e0cc82b5444c.png)
 
