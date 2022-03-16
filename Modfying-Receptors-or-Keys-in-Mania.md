@@ -41,3 +41,22 @@ First, let's screenshot the gameplay first and open it. You may leave the autopl
 
 Second, let's use an image editing software. (I will be using Adobe Photoshop in this one. For those who don't have Photoshop, I recommend using [Photopea](https://www.photopea.com), [paint.net](https://www.getpaint.net/download.html), or [GIMP](https://www.gimp.org))
 
+Then we drag the gameplay image in Photoshop to view it.
+
+![image](https://user-images.githubusercontent.com/55966752/158543266-6ec1958c-2cf9-40de-8a84-ec6c62b8b22c.png)
+
+Now what do we do next? Let's use the Rectangle Tool to measure the note size and receptor size.
+
+![image](https://user-images.githubusercontent.com/55966752/158543484-5e1031c3-bb5c-41b0-ab54-d73354bc271f.png)
+
+As you can see above, the note size is 99px x 99px.
+
+![image](https://user-images.githubusercontent.com/55966752/158543809-a572095b-099d-49ea-863b-e378c66cf931.png)
+
+As for the receptors, its size is 99px x 300px.
+
+Now we've got our measurements, let's go to third, which is to modify the size of the receptors. Open all the receptors you use in Photoshop. In my case, I only have to open one and then I can adjust other receptors later.
+
+Note: I used a color fill layer because the key image has 50% opacity so I can see better.
+
+![image](https://user-images.githubusercontent.com/55966752/158544719-50cdbdb2-dc21-4c63-b7bd-feca847f53e6.png)
