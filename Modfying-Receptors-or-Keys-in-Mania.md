@@ -97,3 +97,32 @@ Then, let's use Rectangle Tool, we'll use it to measure the space between the re
 
 ![image](https://user-images.githubusercontent.com/55966752/158728105-f402f838-c591-4e66-aba3-a7f6d6163e6b.png)
 
+Now, you see that the space between the receptors and hitposition is 81 pixels, that means we'll adjust the position of the receptors elements by 81 pixels downwards. Let's go back to our receptor elements again.
+
+![image](https://user-images.githubusercontent.com/55966752/158728402-08486bbc-bb98-4c20-a08d-63c3c628dba4.png)
+
+What we do next is that, we check the Y position of the element in the Properties Panel, which is this: 
+
+![image](https://user-images.githubusercontent.com/55966752/158728550-8de16f51-1853-42cb-a31a-8a3195a3e552.png)
+
+The Y position value is 101. Since the gap is 81 the last time we measured it, we'll add that value to our Y position, which results to 182. (Don't forget to do the same with the key-down element!)
+
+![image](https://user-images.githubusercontent.com/55966752/158728725-15df98a3-77f1-4bc9-a4d1-55b6f4023492.png)
+
+After doing this, save the file. Refresh the skin in game and check out the result.
+
+![screenshot070](https://user-images.githubusercontent.com/55966752/158728923-605e40f8-7e3c-49a9-9b2d-9ccc33713391.jpg)
+
+Let's check it in Photoshop too if it's the right position.
+
+![image](https://user-images.githubusercontent.com/55966752/158729038-86be8b75-6aad-40d8-9db4-be0bfc33db45.png)
+
+It actually is! Now let's do the same with the other receptors, and refresh the skin in game.
+
+Here's the result:
+
+![screenshot071](https://user-images.githubusercontent.com/55966752/158729195-a12a8985-69ba-41dc-b833-bda5a5d1807e.jpg)
+
+Now that we are done, we can now set our `JudgementLine` and `KeysUnderNotes` to 0 and now you can enjoy having a proper receptor skin in game.
+
+If you have any questions, you can message me in my Twitter or Discord. It's in my README file. As always, have fun playing the game!
