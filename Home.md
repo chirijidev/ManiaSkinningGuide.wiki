@@ -6,4 +6,4 @@ Please take note that everything in here are basically my experiences of making 
 
 Table of Contents:
 
-I. [Modifying Receptors/Keys in Mania](https://github.com/chirijidev/ManiaSkinningGuide/wiki/Modfying-Receptors-or-Keys-in-Mania)
+I. [Modifying Receptors/Keys in Mania](https://github.com/chirijidev/ManiaSkinningGuide/wiki/Modifying-Receptors-or-Keys-in-Mania)
