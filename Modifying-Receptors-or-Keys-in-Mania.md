@@ -8,7 +8,9 @@ Now you probably think that it's probably hard to adjust this, but nope it isn't
 
 ![screenshot064](https://user-images.githubusercontent.com/55966752/158536890-85d1c60b-1aed-4837-bce2-1d66c54cd32b.jpg)
 
-Disclaimer: The assets that I use for the notes and receptors all have the same size and are perfect in shape and pixel. These steps are still applicable to those noteskins which are already modified. However, I recommend using a perfect size of receptors and then modify them later as they maintain better quality than the modified ones.
+## DISCLAIMER
+
+The assets that I use for the notes and receptors all have the same size and are perfect in shape and pixel. These steps are still applicable to those noteskins which are already modified. However, I recommend using a perfect size of receptors and then modify them later as they maintain better quality than the modified ones.
 
 ## Step 1: Preparation and Set-up
 
