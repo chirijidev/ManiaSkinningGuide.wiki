@@ -79,9 +79,21 @@ Here's the result:
 
 ![image](https://user-images.githubusercontent.com/55966752/158726612-fdee4c42-3935-4dfd-9590-9932ae98765c.png)
 
-As you can see, the receptor is now the exactly the same size as the note. Now we do the same with the other receptors, and voila! (Don't forget to convert them to Smart Object first!)
+As you can see, the receptor is now the exactly the same size as the note. Now we do the same with the other receptors, and voila! (Don't forget to convert them to Smart Object first before modifying them!)
 
+![screenshot069](https://user-images.githubusercontent.com/55966752/158727266-29f4c369-0794-49e8-b42e-6f9f82f08bf2.jpg)
 
+We are done with modifying the receptor size! However, the hitposition is really far from it, and that means we'll have to move the receptors in the canvas too. Let's move to step 3.
 
+## Step 3: Moving the Receptor position.
 
+This is my method of moving the receptors to the hitposition. To be honest, I think this method is kinda scuffed, but it works so it ain't that scuffed :P
+
+Let's open the previous image in Photoshop and zoom in to the receptors and hitposition:
+
+![image](https://user-images.githubusercontent.com/55966752/158727819-f803b0c2-24c4-465b-b002-0e824ee674bb.png)
+
+Then, let's use Rectangle Tool, we'll use it to measure the space between the receptors and the hitposition given by the `JudgementLine` in the skin.ini.
+
+![image](https://user-images.githubusercontent.com/55966752/158728105-f402f838-c591-4e66-aba3-a7f6d6163e6b.png)
 
