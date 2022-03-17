@@ -25,7 +25,7 @@ Skin.ini:
 
 After setting this up, do not forget to edit the value `JudgementLine` and `KeysUnderNotes` to 1. This is very important as it will tell us where's the hitposition placed in game. You can use whatever hitposition you like, however I will be using `HitPosition: 468` in this one. 
 
-## Step 2: Modification Time
+## Step 2: Modifying the Size of Receptors
 
 Go back into the game and refresh the skin by pressing `CTRL + ALT + SHIFT + S`. Go to settings first and set your score meter type to `None` especially if your hitposition is like around 450 and above.
 
@@ -67,4 +67,21 @@ Right click the receptor layer, and convert it to smart object:
 
 The reason why we have to convert it to smart object is because we can keep its quality if we squish or stretch the image.
 
-Next, as we have seen that the
+Next, as we have seen that the note's height in game is 99, we will change the height of our receptor here from 300 to 99.
+
+![image](https://user-images.githubusercontent.com/55966752/158725772-ef73cdac-40e5-4a68-a332-80a94ae10b36.png)
+
+After doing this, remove the color fill layer and save the file and refresh the skin in game. (You can do the same with the other receptors for arrows, but it's better to do one receptor first and then modify the other arrow receptors later if it suits well.)
+
+Don't forget to edit the key-down or the pressed key element to be modified too.
+
+Here's the result:
+
+![image](https://user-images.githubusercontent.com/55966752/158726612-fdee4c42-3935-4dfd-9590-9932ae98765c.png)
+
+As you can see, the receptor is now the exactly the same size as the note. Now we do the same with the other receptors, and voila! (Don't forget to convert them to Smart Object first!)
+
+
+
+
+
